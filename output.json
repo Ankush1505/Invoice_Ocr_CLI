@@ -1,0 +1,75 @@
+[
+  {
+    "source_filename": "invoice-101.png",
+    "raw_ocr_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-101\n\nVendor: Acme Office Supplies\nDate: 2026-10-01\n\nCurrency: INR\n\nSubtotal: 1200.50\n\nTax: 216.09\n\nTotal: 1416.59\n",
+    "invoice_number": "TNM-101",
+    "vendor": "Acme Office Supplies",
+    "vendor_normalized": "ACME OFFICE SUPPLIES",
+    "invoice_date": "2026-10-01",
+    "currency": "INR",
+    "subtotal": "1200.50",
+    "tax": "216.09",
+    "total": "1416.59",
+    "subtotal_paise": 120050,
+    "tax_paise": 21609,
+    "total_paise": 141659,
+    "status": "valid",
+    "review_reasons": []
+  },
+  {
+    "source_filename": "invoice-101-copy.png",
+    "raw_ocr_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-101\n\nVendor: ACME OFFICE SUPPLIES\nDate: 01/10/2026\n\nCurrency: INR\n\nSubtotal: 1,200.50\n\nTax: 216.09\n\nTotal: 1,416.59\n",
+    "invoice_number": "TNM-101",
+    "vendor": "ACME OFFICE SUPPLIES",
+    "vendor_normalized": "ACME OFFICE SUPPLIES",
+    "invoice_date": "2026-10-01",
+    "currency": "INR",
+    "subtotal": "1200.50",
+    "tax": "216.09",
+    "total": "1416.59",
+    "subtotal_paise": 120050,
+    "tax_paise": 21609,
+    "total_paise": 141659,
+    "status": "duplicate",
+    "review_reasons": [
+      "Duplicate invoice already exists in database"
+    ]
+  },
+  {
+    "source_filename": "invoice-102.png",
+    "raw_ocr_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-102\n\nVendor: Beta Print Studio\nDate: 2026-10-02\n\nCurrency: INR\n\nSubtotal: 1500.00\n\nTax: 270.00\n\nTotal: 1770.00\n",
+    "invoice_number": "TNM-102",
+    "vendor": "Beta Print Studio",
+    "vendor_normalized": "BETA PRINT STUDIO",
+    "invoice_date": "2026-10-02",
+    "currency": "INR",
+    "subtotal": "1500.00",
+    "tax": "270.00",
+    "total": "1770.00",
+    "subtotal_paise": 150000,
+    "tax_paise": 27000,
+    "total_paise": 177000,
+    "status": "valid",
+    "review_reasons": []
+  },
+  {
+    "source_filename": "invoice-103-review.png",
+    "raw_ocr_text": "SYNTHETIC TEST INVOICE\nInvoice: TNM-103\nVendor: Gamma Paper Co\nDate: [not supplied]\nCurrency: INR\nSubtotal: 1000.00\n\nTax: 180.00\n\nTotal: 1170.00\n",
+    "invoice_number": "TNM-103",
+    "vendor": "Gamma Paper Co",
+    "vendor_normalized": "GAMMA PAPER CO",
+    "invoice_date": null,
+    "currency": "INR",
+    "subtotal": "1000.00",
+    "tax": "180.00",
+    "total": "1170.00",
+    "subtotal_paise": 100000,
+    "tax_paise": 18000,
+    "total_paise": 117000,
+    "status": "needs_review",
+    "review_reasons": [
+      "Invalid or missing date: '[not supplied]'",
+      "Total mismatch: 1000.00 + 180.00 = 1180.00, but invoice shows 1170.00"
+    ]
+  }
+]
