@@ -73,8 +73,8 @@ Amounts are parsed using Python's `Decimal` and stored as integer paise (`amount
 
 ## Where a Human Would Correct or Add Retries
 
-- **Human correction:** Records with status `needs_review` or `error` are written to `output.json` and `scan_logs` with `review_reasons`. In a full system, a human reviewer would open these flagged items, fix the missing or wrong values, and re-run validation before inserting them into `invoices`. This review interface is not built yet.
-- **Retries:** Inside `run_pipeline()` in `main.py` (where Tesseract reads each image inside `try/except`), we could retry failed or unclear scans with basic image cleanup (like grayscale or resizing) or different Tesseract settings before marking them as `error` or `needs_review`. Automatic retries are not built yet.
+- **Human correction:** Any invoice with missing or wrong values gets saved in `output.json` and `scan_logs` with `status = "needs_review"` (or `"error"`). Later, a person can check those flagged files, type in the right values, and save them into the `invoices` table. I did not build a review screen or CLI prompt for that yet.
+- **Retries:** In `main.py` inside `run_pipeline()`, Tesseract only tries to read each image once. If an image fails or gives empty text, I could add a simple loop to try again once or twice (for example, converting the image to grayscale first) before marking it as `"error"`. Retries are not built yet.
 
 ## AI Use
 
